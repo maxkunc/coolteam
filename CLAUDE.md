@@ -92,3 +92,7 @@ nebo po kliknutí „Zobrazit mapu“), `analytika` (zatím nic). Měření pozd
 - [ ] Nasazení: vytvořit `config.php`, ověřit, že hosting má PHP + funkční `mail()`, otestovat doručení poptávky
 - [ ] Rozhodnout theme-color (#99D944 vs. #8BD516)
 - [ ] Po nasazení: Google Search Console (odeslat sitemap), propojit Google Business profil
+
+## Git
+
+- Po dokončení každého úkolu commitnout a pushnout do `main` (výslovné přání majitele repozitáře).
