@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /tools/
+Disallow: /docs/
+Disallow: /poptavka.php
+
+Sitemap: https://www.cool-team.cz/sitemap.xml

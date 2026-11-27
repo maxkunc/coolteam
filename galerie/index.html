@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galerie – fotky z akcí | COOL TEAM catering Hradec Králové</title>
+<meta name="description" content="Fotky z akcí, které jsme zajišťovali – svatby, rauty, firemní akce, grill párty, eventy a Cool Pub. Catering COOL TEAM z Hradce Králové.">
+<link rel="canonical" href="https://www.cool-team.cz/galerie/">
+<meta name="theme-color" content="#99D944">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="COOL TEAM">
+<meta property="og:title" content="Galerie – COOL TEAM catering">
+<meta property="og:url" content="https://www.cool-team.cz/galerie/">
+<meta property="og:image" content="https://www.cool-team.cz/assets/hero-poster.jpg">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/poppins-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/poppins-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/fonts/poppins.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+.page-head{background:#111111;color:#FFFFFF}
+.page-head__in{max-width:1200px;margin:0 auto;padding:72px 24px 56px;display:flex;flex-direction:column;gap:14px}
+.eyebrow{margin:0;font-size:13px;font-weight:600;letter-spacing:2px;color:#99D944}
+.page-head h1{margin:0;font-size:clamp(34px,6vw,52px);line-height:1.1;font-weight:700;letter-spacing:-1px}
+.page-head p{margin:0;font-size:18px;line-height:1.7;color:#D3D7CE;max-width:640px}
+.gallery{max-width:1200px;margin:0 auto;padding:40px 24px 96px;display:flex;flex-direction:column;gap:28px}
+.filters{display:flex;flex-wrap:wrap;gap:10px}
+.filters button{border:0;padding:11px 18px;border-radius:999px;background:#F3F9EA;color:#111111;font-size:15px;font-weight:500;cursor:pointer}
+.filters button:hover{background:#E6F2D3}
+.filters button[aria-pressed="true"]{background:#111111;color:#FFFFFF}
+.filters .count{opacity:.6;margin-left:4px;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;list-style:none;margin:0;padding:0}
+.grid button{display:block;width:100%;padding:0;border:0;border-radius:20px;overflow:hidden;background:#F3F9EA;cursor:zoom-in;aspect-ratio:4/3}
+.grid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.grid button:hover img{transform:scale(1.04)}
+@media (prefers-reduced-motion: reduce){.grid img{transition:none}.grid button:hover img{transform:none}}
+.empty{padding:48px 24px;border-radius:22px;background:#F6F9F1;text-align:center;color:#3F443A;font-size:16px;line-height:1.7}
+.more{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:28px;border-radius:22px;background:#F6F9F1}
+.more p{margin:0;font-size:16px;color:#3F443A}
+/* Prohlížeč fotek */
+.lb{border:0;padding:0;margin:0;width:100vw;height:100vh;max-width:none;max-height:none;background:rgba(10,12,8,.94);color:#FFFFFF}
+.lb[open]{display:flex;align-items:center;justify-content:center}
+.lb::backdrop{background:rgba(10,12,8,.94)}
+.lb figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:12px;max-width:calc(100vw - 32px)}
+.lb img{max-width:calc(100vw - 32px);max-height:calc(100vh - 140px);object-fit:contain;border-radius:12px;display:block}
+.lb figcaption{font-size:14px;color:#D3D7CE;text-align:center}
+.lb__btn{position:absolute;display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#FFFFFF;cursor:pointer}
+.lb__btn:hover{background:rgba(255,255,255,.22)}
+.lb__close{top:16px;right:16px}
+.lb__prev{left:16px;top:50%;transform:translateY(-50%)}
+.lb__next{right:16px;top:50%;transform:translateY(-50%)}
+@media (max-width:640px){.lb__prev,.lb__next{top:auto;bottom:16px;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#obsah">Přeskočit na obsah</a>
+
+<div class="topbar">
+<div class="topbar__in">
+<div class="topbar__contacts">
+<a href="mailto:info@cool-team.cz">info@cool-team.cz</a>
+<a href="tel:+420608114404">+420 608 114 404</a>
+</div>
+<a class="topbar__cta" href="../#nezavazna-poptavka">NEZÁVAZNÁ POPTÁVKA →</a>
+</div>
+</div>
+
+<header class="site-header">
+<div class="site-header__in">
+<a class="site-header__logo" href="../" aria-label="COOL TEAM – úvod"><img src="../assets/logo-dark-text.png" alt="COOL TEAM" width="72" height="51"></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="hlavni-menu">
+<svg class="i-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+<svg class="i-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+<span class="nav-toggle__label">MENU</span>
+</button>
+<nav id="hlavni-menu" class="nav" aria-label="Hlavní menu">
+<a href="../#onas">ÚVOD</a>
+<a href="../#catering">CATERING</a>
+<a href="../#cool-pub">COOL PUB</a>
+<a href="./" aria-current="page">GALERIE</a>
+<a href="../#nasi-klienti">NAŠI KLIENTI</a>
+<a href="../#pronajem">PRONÁJEM VYBAVENÍ</a>
+<a class="nav__cta" href="../#kontakt">KONTAKT</a>
+</nav>
+</div>
+</header>
+
+<main id="obsah">
+<section class="page-head">
+<div class="page-head__in">
+<p class="eyebrow">GALERIE</p>
+<h1>Fotky z našich akcí</h1>
+<p>Svatby, rauty, firemní večírky, grill párty i velké eventy. Vyberte typ akce a podívejte se, jak to u nás vypadá.</p>
+</div>
+</section>
+
+<section class="gallery" aria-label="Fotky">
+<div class="filters" role="group" aria-label="Filtrovat podle typu akce" id="filters" hidden></div>
+<ul class="grid" id="grid"></ul>
+<div class="empty" id="empty" hidden>Fotky z akcí právě připravujeme. Mezitím nás najdete na <a href="https://www.instagram.com/cool_team_hk/">Instagramu</a>.</div>
+<noscript><div class="empty">Galerie potřebuje zapnutý JavaScript. Fotky najdete také na <a href="https://www.instagram.com/cool_team_hk/">Instagramu</a>.</div></noscript>
+<div class="more">
+<p>Chystáte podobnou akci? Rádi vám připravíme nabídku na míru.</p>
+<a class="btn btn--green" href="../#nezavazna-poptavka">Nezávazná poptávka</a>
+</div>
+</section>
+</main>
+
+<dialog class="lb" id="lb" aria-label="Prohlížeč fotek">
+<figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+<button type="button" class="lb__btn lb__close" data-lb="close" aria-label="Zavřít"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+<button type="button" class="lb__btn lb__prev" data-lb="prev" aria-label="Předchozí fotka"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></button>
+<button type="button" class="lb__btn lb__next" data-lb="next" aria-label="Další fotka"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"></path></svg></button>
+</dialog>
+
+<footer class="site-footer">
+<div class="site-footer__in">
+<p style="margin: 0">© 2026 COOL TEAM s.r.o.</p>
+<div class="site-footer__links">
+<a href="../zasady-ochrany-osobnich-udaju/">Zásady ochrany osobních údajů</a>
+<a href="../zasady-ochrany-osobnich-udaju/#cookies" data-open-cookies>Nastavení cookies</a>
+<a href="#obsah">Nahoru ↑</a>
+</div>
+</div>
+</footer>
+
+<div id="cookiebar" class="cookiebar" role="dialog" aria-labelledby="cookiebar-title" hidden>
+<h2 id="cookiebar-title">Cookies a externí obsah</h2>
+<p>Web sám používá jen nezbytné úložiště pro zapamatování této volby. Mapa od Googlu (a případné budoucí měření návštěvnosti) se načte jen s vaším souhlasem. Více v <a href="../zasady-ochrany-osobnich-udaju/#cookies">zásadách ochrany osobních údajů</a>.</p>
+<div class="cookiebar__opts" hidden>
+<label><input type="checkbox" checked disabled> <span><strong style="color:#FFFFFF">Nezbytné</strong> – zapamatování volby cookies. Vždy zapnuto.</span></label>
+<label><input type="checkbox" name="externi"> <span><strong style="color:#FFFFFF">Externí obsah</strong> – mapa Google Maps v sekci Kontakt.</span></label>
+<label><input type="checkbox" name="analytika"> <span><strong style="color:#FFFFFF">Analytické</strong> – měření návštěvnosti (zatím nepoužíváme).</span></label>
+</div>
+<div class="cookiebar__btns">
+<button type="button" class="btn btn--green" data-cookie="all">Přijmout vše</button>
+<button type="button" class="btn btn--ghost" data-cookie="necessary">Jen nezbytné</button>
+<button type="button" class="btn btn--ghost" data-cookie="settings">Nastavení</button>
+<button type="button" class="btn btn--ghost" data-cookie="save" hidden>Uložit výběr</button>
+</div>
+</div>
+<script src="fotky.js"></script>
+<script>
+(function () {
+  'use strict';
+  var data = window.GALERIE || { alba: [], fotky: [] };
+  var grid = document.getElementById('grid');
+  var filters = document.getElementById('filters');
+  var lb = document.getElementById('lb');
+  var lbImg = document.getElementById('lb-img');
+  var lbCap = document.getElementById('lb-cap');
+  var names = {};
+  data.alba.forEach(function (a) { names[a.key] = a.name; });
+  var visible = [];
+  var current = 0;
+
+  if (!data.fotky.length) {
+    document.getElementById('empty').hidden = false;
+    return;
+  }
+
+  // Filtry – jen alba, která mají fotky; filtr se pamatuje v URL (#svatby)
+  function chip(key, label, n) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.dataset.album = key;
+    b.textContent = label;
+    var c = document.createElement('span');
+    c.className = 'count';
+    c.textContent = n;
+    b.appendChild(c);
+    filters.appendChild(b);
+  }
+  if (data.alba.length > 1) {
+    chip('', 'Vše', data.fotky.length);
+    data.alba.forEach(function (a) {
+      chip(a.key, a.name, data.fotky.filter(function (f) { return f.album === a.key; }).length);
+    });
+    filters.hidden = false;
+  }
+
+  function render(album) {
+    visible = data.fotky.filter(function (f) { return !album || f.album === album; });
+    grid.innerHTML = '';
+    visible.forEach(function (f, i) {
+      var li = document.createElement('li');
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Zvětšit: ' + f.alt);
+      var img = document.createElement('img');
+      img.src = f.s;
+      img.alt = f.alt;
+      img.width = f.w;
+      img.height = f.h;
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      b.appendChild(img);
+      b.addEventListener('click', function () { open(i); });
+      li.appendChild(b);
+      grid.appendChild(li);
+    });
+    filters.querySelectorAll('button').forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.dataset.album === album));
+    });
+  }
+
+  filters.addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (!b) return;
+    var album = b.dataset.album;
+    history.replaceState(null, '', album ? '#' + album : location.pathname);
+    render(album);
+  });
+
+  // Prohlížeč
+  function show(i) {
+    current = (i + visible.length) % visible.length;
+    var f = visible[current];
+    lbImg.src = f.l;
+    lbImg.alt = f.alt;
+    lbCap.textContent = f.alt + ' · ' + (names[f.album] || '') + ' · ' + (current + 1) + ' / ' + visible.length;
+    var next = visible[(current + 1) % visible.length];
+    if (next) { var pre = new Image(); pre.src = next.l; }
+  }
+  function open(i) {
+    show(i);
+    if (typeof lb.showModal === 'function') lb.showModal(); else lb.setAttribute('open', '');
+  }
+  function close() {
+    if (typeof lb.close === 'function') lb.close(); else lb.removeAttribute('open');
+    var btns = grid.querySelectorAll('button');
+    if (btns[current]) btns[current].focus();
+  }
+  lb.addEventListener('click', function (e) {
+    var a = e.target.closest('[data-lb]');
+    if (a) {
+      var act = a.dataset.lb;
+      if (act === 'close') close();
+      if (act === 'prev') show(current - 1);
+      if (act === 'next') show(current + 1);
+    } else if (e.target === lb) {
+      close();
+    }
+  });
+  lb.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') show(current - 1);
+    if (e.key === 'ArrowRight') show(current + 1);
+  });
+  lb.addEventListener('cancel', function (e) { e.preventDefault(); close(); });
+  var x0 = null;
+  lb.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  lb.addEventListener('touchend', function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0;
+    if (Math.abs(dx) > 50) show(current + (dx < 0 ? 1 : -1));
+    x0 = null;
+  });
+
+  var start = location.hash.slice(1);
+  render(names[start] ? start : '');
+})();
+</script>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
