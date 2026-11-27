@@ -96,3 +96,5 @@ nebo po kliknutí „Zobrazit mapu“), `analytika` (zatím nic). Měření pozd
 ## Git
 
 - Po dokončení každého úkolu commitnout a pushnout do `main` (výslovné přání majitele repozitáře).
+- Push do `main` spustí `.github/workflows/pages.yml` → nasazení na GitHub Pages (https://maxkunc.github.io/coolteam/).
+  Na Pages se nepublikuje `docs/`, `tools/`, `CLAUDE.md`, `*.php`, `.htaccess`. Pages neumí PHP → formulář tam neodesílá.
